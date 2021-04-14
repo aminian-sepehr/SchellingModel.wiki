@@ -1,8 +1,7 @@
 # Welcome to the SchellingModel wiki!
 
-## to run the project you need to compile the .cpp file first.
-## in order to do that if you are on Linux use g++ or just find a propper compiler for other operating systems.
-### your input is a .txt map you want to segregate and you output is both a ppm file and a final map on terminal.  
+## to run the project you need to compile the .cpp file first.In order to do that if you are on Linux use g++ or just find a propper compiler for other operating systems.
+### your input is a .txt map you want to segregate and your output is both a ppm file and a final map on the terminal.  
 in order to run the program you should call the program from the terminal in the following way:
 
 
